@@ -1,0 +1,12 @@
+{
+  "dataset": "DYR_ECOLI_Thompson_2019",
+  "n_train": 128,
+  "seed": 42,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.46527941945108986,
+  "finetuned_spearman": 0.5905261202771082,
+  "improvement": 0.1252467008260183,
+  "best_val_spearman": 0.592193508514924,
+  "n_epochs": 19
+}

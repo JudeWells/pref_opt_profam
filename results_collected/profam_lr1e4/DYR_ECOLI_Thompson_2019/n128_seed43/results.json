@@ -1,0 +1,18 @@
+{
+  "dataset": "DYR_ECOLI_Thompson_2019",
+  "n_train": 128,
+  "seed": 43,
+  "zero_shot_spearman": 0.43681080234845593,
+  "finetuned_spearman": 0.5275240766470007,
+  "improvement": 0.09071327429854481,
+  "best_val_spearman": 0.4220218264559413,
+  "best_lr": 0.0001,
+  "n_epochs": 11,
+  "config": {
+    "lr_sweep": [
+      0.0001
+    ],
+    "batch_size": 32,
+    "max_epochs": 50
+  }
+}

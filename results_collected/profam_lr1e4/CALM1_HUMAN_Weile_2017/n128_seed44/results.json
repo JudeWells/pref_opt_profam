@@ -1,0 +1,18 @@
+{
+  "dataset": "CALM1_HUMAN_Weile_2017",
+  "n_train": 128,
+  "seed": 44,
+  "zero_shot_spearman": 0.262932683803658,
+  "finetuned_spearman": 0.17911126416559373,
+  "improvement": -0.08382141963806425,
+  "best_val_spearman": 0.1759607868785348,
+  "best_lr": 0.0001,
+  "n_epochs": 11,
+  "config": {
+    "lr_sweep": [
+      0.0001
+    ],
+    "batch_size": 32,
+    "max_epochs": 50
+  }
+}

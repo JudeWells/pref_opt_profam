@@ -1,0 +1,12 @@
+{
+  "dataset": "P53_HUMAN_Giacomelli_2018_WT_Nutlin",
+  "n_train": 48,
+  "seed": 43,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.1750286243151843,
+  "finetuned_spearman": 0.7557557632993298,
+  "improvement": 0.5807271389841455,
+  "best_val_spearman": 0.7659597601171946,
+  "n_epochs": 50
+}

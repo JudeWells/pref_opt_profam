@@ -1,0 +1,41 @@
+# ProFam ranking-based fine-tuning configuration
+
+# Model
+checkpoint_dir: profam_batched/model_checkpoints/profam-1
+attn_implementation: sdpa  # or flash_attention_2
+
+# Data
+proteingym_dir: ProteinGym/DMS_ProteinGym_substitutions
+msa_dir: msas
+
+# 8 single-mutant validation datasets from paper Table 1
+datasets:
+  - BLAT_ECOLX_Jacquier_2013
+  - CALM1_HUMAN_Weile_2017
+  - DLG4_RAT_McLaughlin_2012
+  - DYR_ECOLI_Thompson_2019
+  - P53_HUMAN_Giacomelli_2018_WT_Nutlin
+  - REV_HV1H2_Fernandes_2016
+  - RL40A_YEAST_Roscoe_2013
+  - TAT_HV1BR_Fernandes_2016
+
+# Training
+n_train_values: [24, 48, 128, 512]
+n_val: 128
+n_test: 2000
+seeds: [42, 43, 44]
+max_epochs: 50
+batch_size: 32        # effective batch size for Bradley-Terry loss
+sub_batch_size: 4     # variants per forward pass (GPU memory)
+eval_batch_size: 8    # variants per forward pass during eval
+lr: 1.0e-4
+lr_sweep: [1.0e-4, 3.0e-5, 1.0e-5]  # try all, pick best by validation
+patience: 10          # early stopping patience (epochs)
+
+# MSA conditioning
+max_context_tokens: 8000  # leave room for completion within 8192
+start_tokens: [47, 63]    # [start-of-document], [RAW]
+
+# Hardware
+device: cuda
+dtype: bfloat16

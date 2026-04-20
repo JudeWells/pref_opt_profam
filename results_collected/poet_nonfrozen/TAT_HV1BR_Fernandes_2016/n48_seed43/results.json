@@ -1,0 +1,12 @@
+{
+  "dataset": "TAT_HV1BR_Fernandes_2016",
+  "n_train": 48,
+  "seed": 43,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.26328921947581924,
+  "finetuned_spearman": 0.3676456625826503,
+  "improvement": 0.10435644310683106,
+  "best_val_spearman": 0.5783338674235488,
+  "n_epochs": 46
+}

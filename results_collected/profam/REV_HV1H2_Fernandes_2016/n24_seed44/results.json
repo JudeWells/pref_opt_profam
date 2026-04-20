@@ -1,0 +1,20 @@
+{
+  "dataset": "REV_HV1H2_Fernandes_2016",
+  "n_train": 24,
+  "seed": 44,
+  "zero_shot_spearman": 0.22444283952145758,
+  "finetuned_spearman": 0.3637131213972479,
+  "improvement": 0.1392702818757903,
+  "best_val_spearman": 0.3786675170949127,
+  "best_lr": 0.0001,
+  "n_epochs": 18,
+  "config": {
+    "lr_sweep": [
+      0.0001,
+      3e-05,
+      1e-05
+    ],
+    "batch_size": 32,
+    "max_epochs": 50
+  }
+}

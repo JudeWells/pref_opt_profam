@@ -1,0 +1,12 @@
+{
+  "dataset": "REV_HV1H2_Fernandes_2016",
+  "n_train": 48,
+  "seed": 42,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.19594811179244714,
+  "finetuned_spearman": 0.2870939483757935,
+  "improvement": 0.09114583658334635,
+  "best_val_spearman": 0.17168329976194835,
+  "n_epochs": 15
+}

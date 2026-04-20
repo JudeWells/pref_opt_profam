@@ -1,0 +1,20 @@
+{
+  "dataset": "DLG4_RAT_McLaughlin_2012",
+  "n_train": 24,
+  "seed": 43,
+  "zero_shot_spearman": 0.33243749687227836,
+  "finetuned_spearman": 0.4820569336012176,
+  "improvement": 0.14961943672893924,
+  "best_val_spearman": 0.5316872599515127,
+  "best_lr": 0.0001,
+  "n_epochs": 11,
+  "config": {
+    "lr_sweep": [
+      0.0001,
+      3e-05,
+      1e-05
+    ],
+    "batch_size": 32,
+    "max_epochs": 50
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "BLAT_ECOLX_Jacquier_2013",
+  "n_train": 48,
+  "seed": 43,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.6179042205923062,
+  "finetuned_spearman": 0.6012043142975394,
+  "improvement": -0.01669990629476681,
+  "best_val_spearman": 0.6164931732066683,
+  "n_epochs": 12
+}

@@ -1,0 +1,12 @@
+{
+  "dataset": "DLG4_RAT_McLaughlin_2012",
+  "n_train": 128,
+  "seed": 42,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.4718493867219323,
+  "finetuned_spearman": 0.6562954404350335,
+  "improvement": 0.18444605371310124,
+  "best_val_spearman": 0.7157124320650752,
+  "n_epochs": 20
+}

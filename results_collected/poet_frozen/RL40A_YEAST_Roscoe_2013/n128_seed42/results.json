@@ -1,0 +1,12 @@
+{
+  "dataset": "RL40A_YEAST_Roscoe_2013",
+  "n_train": 128,
+  "seed": 42,
+  "lr": 3e-05,
+  "context_length": 8192,
+  "zero_shot_spearman": 0.40703087612350447,
+  "finetuned_spearman": 0.8042323689294756,
+  "improvement": 0.3972014928059711,
+  "best_val_spearman": 0.8461476835744368,
+  "n_epochs": 30
+}
